@@ -1,0 +1,8 @@
+{
+  "name": "autocad-dotnet",
+  "description": "Comprehensive AutoCAD .NET API reference, patterns, and gotchas for plugin development. Covers AutoCAD 2025 and 2026 (both net8.0) with full API index auto-generated from official SDK documentation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CES Global"
+  }
+}
