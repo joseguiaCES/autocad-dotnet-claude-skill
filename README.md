@@ -1,6 +1,30 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ces-logo-light.png" width="320" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ces-logo-dark.png" width="320" />
+  <img src="assets/ces-logo-dark.png" alt="Childress Engineering Services" width="320" />
+</picture>
+
+<br /><br />
+
 # AutoCAD .NET Claude Skill
 
-A Claude Code plugin that gives AI coding assistants comprehensive knowledge of the AutoCAD .NET API for plugin development.
+**Comprehensive API reference, patterns, and gotchas for Claude Code plugin development**
+
+[![AutoCAD 2025](https://img.shields.io/badge/AutoCAD-2025-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)](https://www.autodesk.com/products/autocad)
+[![AutoCAD 2026](https://img.shields.io/badge/AutoCAD-2026-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)](https://www.autodesk.com/products/autocad)
+[![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-Plugin-D97706?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6IiBmaWxsPSIjRkZGIi8+PC9zdmc+)](https://code.claude.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-C6A35F?style=for-the-badge)](LICENSE)
+
+---
+
+<sub>Built by <a href="https://cesglobal.com">Childress Engineering Services</a> · Dallas-Fort Worth, Texas</sub>
+
+</div>
+
+<br />
 
 ## What This Is
 
@@ -13,14 +37,15 @@ Two-tier knowledge base for AutoCAD .NET plugin development:
 ## Version Coverage
 
 | AutoCAD | .NET Target | NuGet Package | Status |
-|---------|-------------|---------------|--------|
-| 2025 | net8.0 | AutoCAD.NET 25.x | Full coverage |
-| 2026 | net8.0 | AutoCAD.NET 25.1.x | Full coverage |
+|:--------|:------------|:--------------|:------:|
+| 2025    | `net8.0`    | AutoCAD.NET 25.x   | ✅ Full coverage |
+| 2026    | `net8.0`    | AutoCAD.NET 25.1.x | ✅ Full coverage |
 
 ## Installation
 
 1. Clone this repository
 2. Add as a Claude Code plugin:
+
    ```bash
    claude plugin add /path/to/autocad-dotnet-claude-skill
    ```
@@ -61,6 +86,7 @@ autocad-dotnet-claude-skill/
 ## How It Works
 
 When invoked, the skill:
+
 1. Detects your target AutoCAD version from `.csproj` references
 2. Routes to the correct API version (2025 or 2026)
 3. Provides pattern-based guidance for common tasks
@@ -76,7 +102,10 @@ When a new AutoCAD SDK ships:
 dotnet tool install -g dotnet-script
 
 # Generate index for the new version
-dotnet script tools/generate-api-index.csx -- --version 2026 --nuget-root ~/.nuget/packages --output api/2026
+dotnet script tools/generate-api-index.csx -- \
+  --version 2026 \
+  --nuget-root ~/.nuget/packages \
+  --output api/2026
 ```
 
 ## Contributing
@@ -94,6 +123,22 @@ Please ensure all code examples are original and compilable.
 
 MIT License. See [LICENSE](LICENSE) for details.
 
-## Credits
+---
 
-Built by [CES Global](https://thechildresscompanies.com/) from production experience building AutoCAD plugins.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ces-logo-light.png" width="160" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/ces-logo-dark.png" width="160" />
+  <img src="assets/ces-logo-dark.png" alt="CES" width="160" />
+</picture>
+
+<br />
+
+<sub>
+<strong>Childress Engineering Services</strong><br />
+Structural · Curtainwall · Consulting · Residential · Architectural<br />
+<a href="https://cesglobal.com">cesglobal.com</a>
+</sub>
+
+</div>
